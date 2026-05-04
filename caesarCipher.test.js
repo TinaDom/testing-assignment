@@ -15,3 +15,7 @@ test('preserves case', () => {
 test('keeps punctuation', () => {
   expect(caesarCipher('Hello, World!', 3)).toBe('Khoor, Zruog!');
 });
+
+test('handles large shifts', () => {
+  expect(caesarCipher('abc', 29)).toBe('def');
+});

@@ -15,3 +15,7 @@ test('multiplies numbers', () => {
 test('divides numbers', () => {
   expect(calculator.divide(6, 3)).toBe(2);
 });
+
+test('divides by zero', () => {
+  expect(calculator.divide(5, 0)).toBe(Infinity);
+});
